@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_dashboard_config_user,dashboard.config.user,model_dashboard_config,base.group_user,1,1,1,0
+access_dashboard_config_admin,dashboard.config.admin,model_dashboard_config,base.group_system,1,1,1,1
+access_dashboard_config_sales_user,dashboard.config.sales.user,model_dashboard_config,dashboard_system.group_sales_dashboard,1,1,1,0
+access_dashboard_config_crm_user,dashboard.config.crm.user,model_dashboard_config,dashboard_system.group_crm_dashboard,1,1,1,0
+access_dashboard_config_hr_user,dashboard.config.hr.user,model_dashboard_config,dashboard_system.group_hr_dashboard,1,1,1,0
+access_dashboard_config_custom_user,dashboard.config.custom.user,model_dashboard_config,dashboard_system.group_custom_dashboard,1,1,1,0

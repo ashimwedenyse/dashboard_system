@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="dashboard_system.HRDashboard" t-inherit="dashboard_system.Dashboard">
+        <xpath expr="//t[@t-set-slot='control-panel-additional-actions']" position="replace">
+            <t t-set-slot="control-panel-additional-actions">
+                <button class="btn btn-primary" t-on-click="openEmployees">
+                    <i class="fa fa-users"/> Employees
+                </button>
+                <button class="btn btn-info ms-2" t-on-click="openAttendance">
+                    <i class="fa fa-clock-o"/> Attendance
+                </button>
+                <button class="btn btn-warning ms-2" t-on-click="openLeaves">
+                    <i class="fa fa-plane"/> Leaves
+                </button>
+                <button class="btn btn-secondary ms-2" t-on-click="refreshDashboard">
+                    <i class="fa fa-refresh"/> Refresh
+                </button>
+            </t>
+        </xpath>
+    </t>
+</templates>

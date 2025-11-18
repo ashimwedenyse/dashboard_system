@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Define the dashboard.config model -->
+    <record id="model_dashboard_config" model="ir.model">
+        <field name="name">Dashboard Configuration</field>
+        <field name="model">dashboard.config</field>
+        <field name="info">Dashboard Configuration</field>
+    </record>
+</odoo>

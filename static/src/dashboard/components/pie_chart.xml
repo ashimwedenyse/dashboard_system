@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+	<t t-name="dashboard_system.PieChart.extra">
+		<!-- Placeholder template to ensure asset bundle generation succeeds. -->
+		<div class="pie-chart-placeholder"/>
+	</t>
+</templates>

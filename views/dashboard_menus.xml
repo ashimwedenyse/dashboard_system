@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Main Dashboard Menu -->
+        <menuitem id="menu_dashboard_main" 
+                  name="Dashboards" 
+                  sequence="1"/>
+
+        <!-- Sales Dashboard Menu -->
+        <menuitem id="menu_sales_dashboard"
+                  name="Sales Dashboard"
+                  parent="menu_dashboard_main"
+                  action="action_sales_dashboard"
+                  groups="sales_team.group_sale_salesman"
+                  sequence="10"/>
+
+        <!-- CRM Dashboard Menu -->
+        <menuitem id="menu_crm_dashboard"
+                  name="CRM Dashboard"
+                  parent="menu_dashboard_main"
+                  action="action_crm_dashboard"
+                  groups="crm.group_use_lead"
+                  sequence="20"/>
+
+        <!-- HR Dashboard Menu -->
+        <menuitem id="menu_hr_dashboard"
+                  name="HR Dashboard"
+                  parent="menu_dashboard_main"
+                  action="action_hr_dashboard"
+                  groups="hr.group_hr_user"
+                  sequence="30"/>
+    </data>
+</odoo>

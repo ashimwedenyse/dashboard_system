@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Sales Dashboard Action -->
+        <record id="action_sales_dashboard" model="ir.actions.client">
+            <field name="name">Sales Dashboard</field>
+            <field name="tag">dashboard_system.sales_dashboard_action</field>
+        </record>
+
+        <!-- CRM Dashboard Action -->
+        <record id="action_crm_dashboard" model="ir.actions.client">
+            <field name="name">CRM Dashboard</field>
+            <field name="tag">dashboard_system.crm_dashboard_action</field>
+        </record>
+
+        <!-- HR Dashboard Action -->
+        <record id="action_hr_dashboard" model="ir.actions.client">
+            <field name="name">HR Dashboard</field>
+            <field name="tag">dashboard_system.hr_dashboard_action</field>
+        </record>
+
+        <!-- Default Dashboard Action -->
+        <record id="action_default_dashboard" model="ir.actions.client">
+            <field name="name">Dashboard</field>
+            <field name="tag">dashboard_system.dashboard_action</field>
+        </record>
+    </data>
+</odoo>

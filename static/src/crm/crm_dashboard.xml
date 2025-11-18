@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="dashboard_system.CRMDashboard" t-inherit="dashboard_system.Dashboard">
+        <xpath expr="//t[@t-set-slot='control-panel-additional-actions']" position="replace">
+            <t t-set-slot="control-panel-additional-actions">
+                <button class="btn btn-primary" t-on-click="openLeads">
+                    <i class="fa fa-users"/> Leads
+                </button>
+                <button class="btn btn-success ms-2" t-on-click="openOpportunities">
+                    <i class="fa fa-star"/> Opportunities
+                </button>
+                <button class="btn btn-info ms-2" t-on-click="createLead">
+                    <i class="fa fa-plus"/> New Lead
+                </button>
+                <button class="btn btn-secondary ms-2" t-on-click="refreshDashboard">
+                    <i class="fa fa-refresh"/> Refresh
+                </button>
+            </t>
+        </xpath>
+    </t>
+</templates>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="dashboard_system.SalesDashboard" t-inherit="dashboard_system.Dashboard">
+        <xpath expr="//t[@t-set-slot='control-panel-additional-actions']" position="replace">
+            <t t-set-slot="control-panel-additional-actions">
+                <button class="btn btn-primary" t-on-click="openSalesOrders">
+                    <i class="fa fa-shopping-cart"/> Sales Orders
+                </button>
+                <button class="btn btn-info ms-2" t-on-click="openQuotations">
+                    <i class="fa fa-file-text"/> Quotations
+                </button>
+                <button class="btn btn-success ms-2" t-on-click="openProducts">
+                    <i class="fa fa-cube"/> Products
+                </button>
+                <button class="btn btn-secondary ms-2" t-on-click="refreshDashboard">
+                    <i class="fa fa-refresh"/> Refresh
+                </button>
+            </t>
+        </xpath>
+    </t>
+</templates>

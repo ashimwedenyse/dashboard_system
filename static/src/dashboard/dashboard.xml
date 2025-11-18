@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="dashboard_system.Dashboard">
+        <Layout className="'o_dashboard h-100'" display="{ controlPanel: {} }">
+            <t t-set-slot="control-panel-additional-actions">
+                <button class="btn btn-primary" t-on-click="openCustomers">
+                    <i class="fa fa-users"/> Customers
+                </button>
+                <button class="btn btn-secondary ms-2" t-on-click="refreshDashboard">
+                    <i class="fa fa-refresh"/> Refresh
+                </button>
+            </t>
+            
+            <div class="o_dashboard_content p-3">
+                <div t-if="state.isLoading" class="text-center p-5">
+                    <i class="fa fa-spinner fa-spin fa-3x"/>
+                    <p class="mt-3">Loading dashboard...</p>
+                </div>
+                
+                <div t-else="" class="dashboard-grid">
+                    <t t-foreach="state.items" t-as="item" t-key="item.id">
+                        <DashboardItem t-props="{ size: item.size || 1 }">
+                            <t t-component="item.component" t-props="item.props"/>
+                        </DashboardItem>
+                    </t>
+                </div>
+            </div>
+        </Layout>
+    </t>
+
+    <t t-name="dashboard_system.DashboardItem">
+        <div class="dashboard-item card" t-att-style="containerStyle">
+            <div class="card-body">
+                <t t-slot="default"/>
+            </div>
+        </div>
+    </t>
+
+    <t t-name="dashboard_system.NumberCard">
+        <div class="number-card text-center">
+            <div t-if="props.icon" class="number-card-icon mb-2">
+                <i t-att-class="'fa ' + props.icon + ' fa-2x text-' + (props.color || 'primary')"/>
+            </div>
+            <h3 class="number-card-value mb-1" t-esc="formattedValue"/>
+            <p class="number-card-title mb-0" t-esc="props.title"/>
+            <small t-if="props.subtitle" class="text-muted" t-esc="props.subtitle"/>
+        </div>
+    </t>
+
+    <t t-name="dashboard_system.PieChart">
+        <div class="pie-chart">
+            <h5 t-if="props.title" class="chart-title text-center mb-3" t-esc="props.title"/>
+            <div class="chart-container" style="position: relative; height: 300px;">
+                <canvas t-ref="canvas"/>
+            </div>
+        </div>
+    </t>
+</templates>
